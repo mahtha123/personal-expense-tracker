@@ -1,5 +1,7 @@
 # Personal Expense Tracker
 
+[![Java CI](https://github.com/mahtha123/personal-expense-tracker/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mahtha123/personal-expense-tracker/actions/workflows/ci.yml)
+
 A Java 17 command-line app for recording USD expenses and reviewing spending by month and category. It uses the Java standard library at runtime and JUnit 5 for tests.
 
 ## Features
